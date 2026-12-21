@@ -10,9 +10,9 @@ I build technology products informed by real business operations. My background 
 
 | Venture | What it does |
 | --- | --- |
-| [RentRovver](https://rentrovver.com/) | Self-drive car rental business in Lucknow and Gorakhpur. |
-| [BossEye](https://bosseye.co/) | Rental management software and booking websites for car and bike rental businesses. |
-| [CityVibe](https://cityvibe.club/) | Virtual city exploration through real-world drives, rides, walks and local places. |
+| [RentRovver](https://rentrovver.com/) | Self-drive car rental business in Lucknow and Gorakhpur. [Browse cars](https://rentrovver.com/cars). |
+| [BossEye](https://bosseye.co/) | Rental management software and booking websites for car and bike rental businesses. [Create a workspace](https://bosseye.co/become-a-partner). |
+| [CityVibe](https://cityvibe.club/) | Virtual city exploration through real-world drives, rides, walks and local places. [Explore Lucknow](https://cityvibe.club/city/lucknow). |
 
 ## Engineering background
 
